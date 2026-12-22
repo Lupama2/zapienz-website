@@ -1,6 +1,26 @@
 [build]
   publish = "."
 
+# Internal docs live in this folder but must not be served publicly.
+# force = true applies the rule even though the files exist.
+[[redirects]]
+  from = "/README.md"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/CLAUDE.md"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/content/*"
+  to = "/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
