@@ -38,7 +38,7 @@ Meanwhile, parents are left without tools. Schools are behind. And no existing a
 
 Zapienz is an artificial intelligence designed specifically for children ages 5 to 12. It offers safe and controlled access to information, with a focus on exploration, learning, education, and personal development — all through a dual interface and under robust parental controls.
 
-### For Children — A Safe Companion
+### For Children — A Safe Space to Explore
 - Age-appropriate AI conversations designed for curiosity and learning
 - Content adapted to each child's age, interests, and development stage
 - A warm, engaging interface that makes AI exploration fun and educational
